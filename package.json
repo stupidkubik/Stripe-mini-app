@@ -19,7 +19,7 @@
     "check": "npm run lint && npm run typecheck && npm run format:check && npm run test:unit -- --run"
   },
   "dependencies": {
-    "@hookform/resolvers": "^7.0.13",
+    "@hookform/resolvers": "^7.0.37",
     "@neondatabase/serverless": "^1.2.2",
     "@radix-ui/react-dialog": "^1.3.7",
     "@radix-ui/react-slot": "^1.5.4",
